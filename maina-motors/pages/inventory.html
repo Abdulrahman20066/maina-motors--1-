@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory · MAINA MOTORS</title>
+<link rel="icon" href="../assets/icons/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/showroom.css">
+<link rel="stylesheet" href="../css/inventory.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="inventory" data-root="../">
+<main class="page">
+  <h1>Inventory</h1>
+  <form id="filters">
+    <fieldset class="cats"><legend class="sr">Category</legend>
+      <label><input type="radio" name="category" value="" checked><span>All vehicles</span></label>
+      <label><input type="radio" name="category" value="luxury"><span>Luxury</span></label>
+      <label><input type="radio" name="category" value="sports"><span>Sports</span></label>
+      <label><input type="radio" name="category" value="supercars"><span>Supercars</span></label>
+      <label><input type="radio" name="category" value="suvs"><span>SUVs</span></label>
+      <label><input type="radio" name="category" value="sedans"><span>Sedans</span></label>
+    </fieldset>
+    <div class="fields">
+      <label>Search<input type="search" name="q" placeholder="Model, year, engine"></label>
+      <label>Brand<select name="brand"><option value="">All brands</option></select></label>
+      <label>Max price<select name="max"><option value="">Any price</option><option value="100000000">₦100m</option><option value="115000000">₦115m</option><option value="125000000">₦125m</option><option value="140000000">₦140m</option></select></label>
+      <label>Availability<select name="status"><option value="">All</option><option value="true">Available</option><option value="false">Sold</option></select></label>
+      <label>Sort<select name="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="newest">Newest</option><option value="power">Most powerful</option></select></label>
+      <button type="reset" class="btn ghost">Reset filters</button>
+    </div>
+  </form>
+  <p id="count" class="muted" aria-live="polite"></p>
+  <div id="grid"></div>
+</main>
+<script type="module" src="../js/inventory.js"></script>
+</body></html>

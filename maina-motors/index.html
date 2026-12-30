@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Showroom · MAINA MOTORS</title>
+<link rel="icon" href="assets/icons/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/showroom.css">
+<link rel="stylesheet" href="css/inventory.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="showroom" data-root="">
+<div class="loader" aria-hidden="true"><div><b>MAINA MOTORS</b><span>DRIVE YOUR DREAM.</span><i></i></div></div>
+<main>
+  <section class="showroom">
+    <div id="stage"><div id="fallback"></div></div>
+    <div class="hud-title"><span id="city"></span><small id="notice">Drag to rotate · pinch or use + / − to zoom</small></div>
+    <div class="view-controls">
+      <button id="left" aria-label="Rotate left">⟲</button><button id="right" aria-label="Rotate right">⟳</button>
+      <button id="zoomIn" aria-label="Zoom in">+</button><button id="zoomOut" aria-label="Zoom out">−</button>
+      <button id="home" aria-label="Reset view">⌂</button>
+    </div>
+    <button id="toggleGarage" class="btn ghost" aria-expanded="false">Customise</button>
+    <aside id="garage" class="glass" aria-label="Customisation garage">
+      <header><strong>Garage</strong><button id="closeGarage" aria-label="Close garage">×</button></header>
+      <div class="tabs"><button data-tab="paint">Paint</button><button data-tab="rim">Rims</button><button data-tab="kit">Body kit</button></div>
+      <div class="options"></div>
+      <div class="row"><button class="btn" id="apply">Apply changes</button><button class="btn ghost" id="reset">Reset</button></div>
+    </aside>
+    <aside id="info" class="glass" aria-live="polite"></aside>
+  </section>
+  <section class="carousel" aria-label="Choose a vehicle">
+    <button id="prev" class="arrow" aria-label="Previous vehicle">‹</button>
+    <div id="strip"></div>
+    <button id="next" class="arrow" aria-label="Next vehicle">›</button>
+  </section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module" src="js/home.js"></script>
+</body></html>
